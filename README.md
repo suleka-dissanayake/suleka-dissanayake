@@ -15,7 +15,7 @@
 
 ### 🛠️ Technical Stack & Tooling
 
-**Languages & Core:**  
+**Languages & Frameworks:**  
 <p align="left">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="44" height="44" title="Python"/>
   &nbsp;
@@ -26,22 +26,15 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="44" height="44" title="JavaScript"/>
   &nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="SQL" width="44" height="44" title="SQL"/>
-</p>
-
-<br/>
-
-**Frameworks & Platforms:**  
-<p align="left">
+  <br/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="44" height="44" title="React"/>
   &nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="44" height="44" title="Node.js"/>
   &nbsp;
   <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="44" height="44" title="Postman"/>
-</p>
+</p> 
 
-<br/>
-
-**Systems, Security & DevOps:**  
+**Systems, Security & DevOps:**
 <p align="left">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="44" height="44" title="Linux"/>
   &nbsp;
