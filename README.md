@@ -82,6 +82,21 @@
 
 ---
 
+###
+
+<h3 align="left">🐲 My Stats</h3>
+
+###
+
+<table>
+  <tr>
+    <td><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=suleka-dissanayake&theme=gotham" height="165" /></td>
+    <td><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=suleka-dissanayake&theme=gotham" height="165" /></td>
+  </tr>
+</table>
+
+---
+
 ### 🌐 Connect With Me
 
 <table border="0">
