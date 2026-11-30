@@ -45,6 +45,20 @@
 
 ---
 
+<h2 align="left">📊 GitHub Analytics</h2>
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=suleka-dissanayake&show_icons=true&theme=gotham&hide_border=true&count_private=true&include_all_commits=true" />
+  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=suleka-dissanayake&theme=gotham&hide_border=true" />
+</p>
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=suleka-dissanayake&layout=compact&theme=gotham&hide_border=true&langs_count=8" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=suleka-dissanayake&theme=gotham&utcOffset=5.5" />
+</p>
+
+---
+
 ### 📜 Verified Credentials & Certifications
 
 - Obtained **1.9029** Z-Score and a **Gold Medal** as a **Top-Performer** at G.C.E. A/L Examination (2023/2024) in **Engineering Technology** stream with **ABB** (Sri Lanka).
