@@ -9,7 +9,7 @@
 ### 🔭 Current Focus & Initiatives
 - 🛡️ Developing skills in **DevSecOps**, **Vehicular Technologies**, **CI/CD pipeline security**, and **Cloud Infrastructure**.
 - 🤖 Building **AI & Machine Learning pipelines** with Python.
-- 🌐 Active in developer ecosystems: Advocating for API literacy via **Postman** and open-source collaboration through **IEEE** & **AIESEC**.
+- 🌐 Holding IGVP-oGT in AIESEC in Vavuniya.
 
 ---
 
@@ -72,7 +72,7 @@
 | Organization | Role / Capacity | Key Focus |
 | :--- | :--- | :--- |
 | **IEEE** | Active Member | Technical workshops, hackathons, and research initiatives |
-| **AIESEC** | oGT (Front Office) / Finance (Back Office) | Cross-cultural exchange, finance workflows, and operations |
+| **AIESEC** | IGVP-oGT | Cross-cultural exchange, finance workflows, and operations |
 | **Postman** | Certified Student Expert | Conducting API literacy and testing awareness sessions |
 
 ---
